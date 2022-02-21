@@ -5,9 +5,9 @@ The mobile base is made out how easy to find materials and components. Its compl
 ## Bill Of Material
 * 2' X 3' X 1/4" plywood
 * 80mm Mecanum Wheels ([robotshop](https://www.robotshop.com/ca/en/80mm-mecanum-wheel-kit-4x.html))
-* Pololu 50:1 12VDC motor
-* Servocity motor mount
-* 
+* Pololu 50:1 12VDC motor ([pololu](https://www.pololu.com/product/4753))
+* Servocity 1/4" hub ([servocity](https://www.servocity.com/0-250-0-770-set-screw-hub/))
+* Servocity motor mount 
 ## Assembly
 
 ## Setup
