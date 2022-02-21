@@ -7,7 +7,14 @@ The mobile base is made out how easy to find materials and components. Its compl
 * 80mm Mecanum Wheels ([robotshop](https://www.robotshop.com/ca/en/80mm-mecanum-wheel-kit-4x.html))
 * Pololu 50:1 12VDC motor ([pololu](https://www.pololu.com/product/4753))
 * Servocity 1/4" hub ([servocity](https://www.servocity.com/0-250-0-770-set-screw-hub/))
-* Servocity motor mount 
+* Pololu motor mount ([pololu](https://www.pololu.com/product/1084))
+* Arduino Mega 2560 ([arduino](https://store-usa.arduino.cc/products/arduino-mega-2560-rev3))
+* Cytron MD13s drives ([cytron](https://www.cytron.io/p-13amp-6v-30v-dc-motor-driver))
+* Connector kits ([amazon](https://www.amazon.ca/Yangoutool-Dupont-connecteurs-cliquet-JST-XH/dp/B07X9MJ8G2/ref=sr_1_3_sspa?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=22K7F4Z52OQK1&keywords=jst+connector+kit&qid=1645481928&sprefix=jst+connector+kit%2Caps%2C71&sr=8-3-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFFVjVON0VMUDJCRUImZW5jcnlwdGVkSWQ9QTA0OTM2NDYzUFdHRDM1M1NMMUROJmVuY3J5cHRlZEFkSWQ9QTAwMjk1ODM5VlFUSjM0OTNUS0Emd2lkZ2V0TmFtZT1zcF9hdGYmYWN0aW9uPWNsaWNrUmVkaXJlY3QmZG9Ob3RMb2dDbGljaz10cnVl))
+* Protoboard kit ([amazon](https://www.amazon.ca/-/fr/circuit-imprim%C3%A9-comprenant-prototypes-connecteurs/dp/B07CK3RCKS/ref=sr_1_19?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3NVZLTCBUQTI6&keywords=protoboard+kit&qid=1645482000&sprefix=protoboard+kit%2Caps%2C71&sr=8-19))
+* Grove connector ([robotshop](https://www.robotshop.com/ca/fr/connecteur-grove-4-broches-10.html))
+* PCB spacer kit ([amazon](https://www.amazon.ca/Litorange-entretoises-hexagonales-femelle-circuit/dp/B07TP2YYQB/ref=sr_1_1_sspa?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3PX4RNR4ABLM5&keywords=pcb+spacer&qid=1645482172&sprefix=pcb+spacer%2Caps%2C74&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyMzhTRTFZSEFKTVYzJmVuY3J5cHRlZElkPUExMDMyMzczUlg1QkE5RUk1STRVJmVuY3J5cHRlZEFkSWQ9QTA3NTI5NDUyWEg1OUNPOEtOWDhXJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==))
+* 22 awg wires ([robotshop](https://www.robotshop.com/ca/fr/kit-fils-pvc-noyau-solide-plusivo-22awg-6-couleurs-10-m-chacun.html))
 ## Assembly
 
 ## Setup
