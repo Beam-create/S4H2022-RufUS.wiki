@@ -3,6 +3,8 @@
 The mobile base is made out how easy to find materials and components. Its completion require access to a wood laser cutter, 3d printer and electronics tools such as an welding iron, multimeters and power source.
 
 ## Bill Of Material
+* M3 X 0.5 screws
+* M3 X 0.5 nuts
 * 2' X 3' X 1/4" plywood
 * 80mm Mecanum Wheels ([robotshop](https://www.robotshop.com/ca/en/80mm-mecanum-wheel-kit-4x.html))
 * Pololu 50:1 12VDC motor ([pololu](https://www.pololu.com/product/4753))
@@ -15,6 +17,18 @@ The mobile base is made out how easy to find materials and components. Its compl
 * Grove connector ([robotshop](https://www.robotshop.com/ca/fr/connecteur-grove-4-broches-10.html))
 * PCB spacer kit ([amazon](https://www.amazon.ca/Litorange-entretoises-hexagonales-femelle-circuit/dp/B07TP2YYQB/ref=sr_1_1_sspa?__mk_fr_CA=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3PX4RNR4ABLM5&keywords=pcb+spacer&qid=1645482172&sprefix=pcb+spacer%2Caps%2C74&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEyMzhTRTFZSEFKTVYzJmVuY3J5cHRlZElkPUExMDMyMzczUlg1QkE5RUk1STRVJmVuY3J5cHRlZEFkSWQ9QTA3NTI5NDUyWEg1OUNPOEtOWDhXJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==))
 * 22 awg wires ([robotshop](https://www.robotshop.com/ca/fr/kit-fils-pvc-noyau-solide-plusivo-22awg-6-couleurs-10-m-chacun.html))
-## Assembly
+
+## Mechanical Assembly
+Refer to the BASE/CAD folder for details about assembly
+### Frame assembly
+
+### Wheel assembly
+
+## Electrical Assembly
+### Custom protoboard
+A protoboard was designed as an interface between the motor drives, the encoders and the arduino. The protoboard redirect power from the power-supply to every components, and connects the relevent pins from the drives and encoders to the arduino. 
+Electrical schematics of the protoboard:
+
+### Components layout
 
 ## Setup
