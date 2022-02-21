@@ -20,7 +20,7 @@ The mobile base is made out how easy to find materials and components. Its compl
 * 22 awg wires ([robotshop](https://www.robotshop.com/ca/fr/kit-fils-pvc-noyau-solide-plusivo-22awg-6-couleurs-10-m-chacun.html))
 
 ## Mechanical Assembly
-Refer to the BASE/CAD folder for details about assembly
+Refer to the BASE/CAD folder for details about assembly, STL and DXF files for making the parts.
 ### Frame assembly
 
 ### Wheel assembly
