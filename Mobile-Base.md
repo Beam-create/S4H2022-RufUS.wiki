@@ -22,7 +22,7 @@ The mobile base is made out how easy to find materials and components. Its compl
 ## Mechanical Assembly
 Refer to the BASE/CAD folder for details about assembly, STL and DXF files for making the parts.
 ### Frame assembly
-![S4H2022_Base_000](https://user-images.githubusercontent.com/72213923/155042243-01bb7541-6a4f-4fa2-b3ff-e6b4d86f9400.JPG)
+![S4H2022_Base_000](https://user-images.githubusercontent.com/72213923/155043265-a48b9cb9-ba62-4f9d-9cca-9c9b88f82a11.JPG)
 
 ### Wheel assembly
 ![S4H2022_Base_wheel_assy](https://user-images.githubusercontent.com/72213923/155043038-8b1f1ff6-de8e-483d-bc60-c8016de359c1.JPG)
