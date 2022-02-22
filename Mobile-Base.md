@@ -1,7 +1,7 @@
 # How to build the mobile base
 ![Base_mec_cool](https://user-images.githubusercontent.com/72213923/155202295-f0e4fc5b-6d43-4b49-9942-6be311430c08.jpg)
 
-The mobile base is made out of easy to find materials and components. Its completion require access to a wood laser cutter, 3d printer and electronics tools such as an welding iron, multimeters and power source.
+The mobile base is made out of easy to find materials and components. Its completion require access to a wood laser cutter, 3d printer and electronics tools such as a welding iron, multimeter and 12V power source.
 
 ## Bill Of Material
 * M3 X 0.5 screws
