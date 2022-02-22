@@ -28,6 +28,8 @@ Refer to the BASE/CAD folder for details about assembly, STL and DXF files for m
 ![S4H2022_Base_wheel_assy](https://user-images.githubusercontent.com/72213923/155043038-8b1f1ff6-de8e-483d-bc60-c8016de359c1.JPG)
 
 ## Electrical Assembly
+![Base_elec](https://user-images.githubusercontent.com/72213923/155202543-286f9da8-20ac-4cc9-b509-e796d946be58.jpg)
+
 ### Custom protoboard
 A protoboard was designed as an interface between the motor drives, the encoders and the arduino. The protoboard redirect power from the power-supply to every components, and connects the relevent pins from the drives and encoders to the arduino.
 
