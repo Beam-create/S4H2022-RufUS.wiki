@@ -39,4 +39,11 @@ Les étapes de calibration sont :
 
 *Pour ce faire, Matlab/Python sont de bons outils d'analyse numérique. 
 
+# Dépendances logicielles
+Pour le fonctionnement bas-niveau du bras, le code c++ doit inclure les librairies externes suivantes:
+
+1- Servo.h, librairie Arduino pour le contrôle de servo moteur selon une commande PWM ou un angle. Lien de téléchargement: https://github.com/arduino-libraries/Servo
+
+2- Ramp.h, librairie d'interpolation de donnée afin d'adoucir les mouvements du bras robot.
+
 # Schéma électriques 
