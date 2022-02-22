@@ -37,5 +37,6 @@ Schématique du circuit:
 ![Protoboard_bb](https://user-images.githubusercontent.com/72213923/155229780-27ae935b-ab3d-436e-97aa-f6ffdb75b204.jpg)
 
 ### Placement des composantes
+![Component_diagram_bb](https://user-images.githubusercontent.com/72213923/155239577-a77ee172-6b0a-4ecf-ac75-24d401657928.jpg)
 
 ## Préparer la base
