@@ -1,4 +1,4 @@
-# How to build the mobile base
+# Comment fabriquer la base mobile
 ![Base_mec_cool](https://user-images.githubusercontent.com/72213923/155202295-f0e4fc5b-6d43-4b49-9942-6be311430c08.jpg)
 
 La base mobile est faite de matériaux et de composants faciles à trouver. Sa réalisation nécessite l'accès à une découpeuse laser à bois, une imprimante 3d et des outils électroniques tels qu'un fer à souder, un multimètre et une source d'alimentation 12V.
