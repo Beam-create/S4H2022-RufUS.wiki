@@ -5,3 +5,7 @@
 # Control of the robot arm
 
 ## Inverse kinematic
+
+## Servo calibration
+
+## Low level control
