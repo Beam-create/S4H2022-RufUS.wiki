@@ -34,6 +34,7 @@ Refer to the BASE/CAD folder for details about assembly, STL and DXF files for m
 A protoboard was designed as an interface between the motor drives, the encoders and the arduino. The protoboard redirect power from the power-supply to every components, and connects the relevent pins from the drives and encoders to the arduino.
 
 Electrical schematics of the protoboard:
+![Protoboard_bb](https://user-images.githubusercontent.com/72213923/155229780-27ae935b-ab3d-436e-97aa-f6ffdb75b204.jpg)
 
 ### Components layout
 
