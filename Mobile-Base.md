@@ -39,4 +39,6 @@ Schématique du circuit:
 ### Placement des composantes
 ![Component_diagram_bb](https://user-images.githubusercontent.com/72213923/155239577-a77ee172-6b0a-4ecf-ac75-24d401657928.jpg)
 
-## Préparer la base
+## Préparation logicielle
+### Arduino
+
