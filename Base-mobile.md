@@ -45,6 +45,6 @@ Schématique du circuit:
 Une fois l'installation du projet fait dans un ordinateur, utilisez le module platformIO disponnible dans VScode afin de compiler et télécharger le code main.cpp dans l'arduino.
 
 ### Jetson Nano
-*S'assurer que le Jetson Nano possède Ubuntu 20.04.
-*Installer le projet en exécutant le fichier Installation.sh dans un terminal.
-*Connecter l'arduino au Jeston Nano via un cable usb.
+* S'assurer que le Jetson Nano possède Ubuntu 20.04.
+* Installer le projet en exécutant le fichier Installation.sh dans un terminal.
+* Connecter l'arduino au Jeston Nano via un cable usb.
