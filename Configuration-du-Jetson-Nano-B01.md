@@ -1,6 +1,7 @@
 # Installation de Ubuntu 20.04
 
 # Création d'un hotspot
+La création d'un réseau wi-fi dit "hotspot" sur un appareil permet à un ordinateur tiers de se connecter à cet appareil et à avoir accès à l'internet sans fil si l'appareil recoit une connexion internet filaire. Par extension, cela permet à l'ordinateur tiers d'accéder au terminal de l'appareil par "ssh" afin de lancer des commandes (voir la section correspondante). Le but ici est donc de lancer les commandes ROS sur le Jetson Nano à partir d'un autre ordinateur sans connexion filaire reliant les deux appareils.
 ## Méthode 1 (simple)
 1. Aller dans la section "Wi-Fi" des paramètres de Ubuntu du Jetson Nano
 2. Appuyer sur les trois petits points en haut à droite de la fenêtre, puis sélectionner "Allumer le point d'accès Wi-Fi..."
