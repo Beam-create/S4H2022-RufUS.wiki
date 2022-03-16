@@ -19,7 +19,9 @@
 4. Modifier au minimum ces paramètres dans l'onglet "Wi-Fi":
 
    i. Assigner un nom à la connexion (au choix)
+
    ii. Assigner un SSID (au choix)
+
    iii. Sélectionner le mode "Hotspot"
 ![image](https://user-images.githubusercontent.com/72227100/158658275-4d16baf1-97ac-4aad-9bb6-327275073e60.png)
 5. Optionnel: Modifier les autres paramètres selon les besoins
