@@ -2,6 +2,8 @@
 
 [Instructions de montage du bras.pdf](https://github.com/Beam-create/S4H2022-RufUS/files/8430149/Instructions.de.montage.du.bras.pdf)
 
+Voici le site sur lequel ces instructions sont basés : [lien](http://www.eezyrobots.it/eba_mk2.html)
+
 Tout crédit pour le modèle utilisé se réserve à: Carlo Franciscone, daGHIZmo (profil thingiverse: https://www.thingiverse.com/daghizmo/designs).
 
 Certaines modifications au niveau du dimensionnement ont été apportés afin de répondre au besoin du projet RufUS: 
@@ -35,5 +37,3 @@ Pour le fonctionnement bas-niveau du bras, le code c++ doit inclure les librairi
 1- Servo.h, librairie Arduino pour le contrôle de servo moteur selon une commande PWM ou un angle. Lien de téléchargement: https://github.com/arduino-libraries/Servo
 
 2- Ramp.h, librairie d'interpolation de donnée afin d'adoucir les mouvements du bras robot.
-
-# Schéma électriques 
