@@ -31,6 +31,13 @@ Le dossier BASE/CAD contient plus de détails sur l'assemblage, ainsi que les ST
 ## Assemblage électrique
 ![Base_elec](https://user-images.githubusercontent.com/72213923/155202543-286f9da8-20ac-4cc9-b509-e796d946be58.jpg)
 
+### Circuit imprimé
+Un PCB a été concu afin de facilliter les branchements électriques. Toute l'information reliée au sens des branchements est indiqué directement sur le circuit. Pour se procurer le PCB, il suffit d'aller sur un site de commande de pcb en ligne (ex: [jlcpcb.com](https://jlcpcb.com/VGB?gclid=CjwKCAjw9LSSBhBsEiwAKtf0n9PKT3Qgz4o0cPbz0CCLisM4oUogkxZFzJCL4dg2W4-eoO5GJ_axChoCpaEQAvD_BwE)) et d'y uploader le dossier compressé  [*production.zip*](https://drive.google.com/drive/folders/1pmGMpgm3lDUkDIR4QgA63MoetY-G-5LL). Aucun paramètre par défaut n'est à modifier.
+#### Pièces requises:
+1.  [Pin header](https://www.amazon.ca/-/fr/10-Paire-femelle-broches-Connecteur-Arduino/dp/B019WOPOHI/ref=sr_1_10?__mk_fr_CA=ÅMÅŽÕÑ&crid=2QZMUE8YLUWN3&keywords=pin+header&qid=1649268265&sprefix=pin+header%2Caps%2C54&sr=8-10)
+2. [Convertisseur DC-DC](https://www.amazon.ca/-/fr/gp/product/B07VVXF7YX/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
+3. [Connecteur bornier](https://www.amazon.ca/-/fr/gp/product/B07H5G7GC6/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&th=1)
+4. [Connecteur grove](https://www.amazon.ca/-/fr/WOWOONE-connecteurs-femelles-Micro-broches/dp/B08RHGT3W3/ref=sr_1_38?__mk_fr_CA=ÅMÅŽÕÑ&crid=2IVHVETWWB96F&keywords=grove+connectors+4&qid=1649268329&sprefix=grove+connectors+4%2Caps%2C57&sr=8-38)
 ### Circuit prototype
 Un protoboard a été conçu comme une interface entre les moteurs, les encodeurs et l'arduino. Le protoboard redirige l'alimentation de l'alimentation vers tous les composants et connecte les broches pertinentes des contrôleurs et des encodeurs à l'arduino.
 
